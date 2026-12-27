@@ -1,0 +1,25 @@
+# Rust build outputs
+/target/
+/dist/
+*.pdb
+
+# Packaged binaries & runtime libraries (distribute via GitHub Releases)
+*.exe
+*.dll
+*.zip
+
+# Local logs, databases, PDFs & caches
+*.log
+*.pdf
+*.db
+*.db-*
+__pycache__/
+Microsoft/
+
+# Local maintenance / handoff scratch files
+开发交接.md
+rebuild-and-package.ps1
+tools/apply_cleanup_and_icon.ps1
+tools/check_topics_readonly.py
+.DS_Store
+Thumbs.db
