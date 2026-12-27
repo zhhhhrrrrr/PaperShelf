@@ -2,8 +2,6 @@
 
 面向科研阅读与文献整理的 Windows 原生论文书架与 PDF 阅读器，基于 **Rust 2024 + GPUI + PDFium + SQLite** 构建。
 
-以「温润学术纸感」为视觉基调，兼顾本地秒开、无 Electron 内存开销、Markdown 双向知识管理与离线/在线学术辅助能力。
-
 ## 核心特性
 
 - **原生轻量体验**：单可执行文件 + `pdfium.dll` 即可独立运行，无需安装 Python、Node.js 或浏览器内核。
